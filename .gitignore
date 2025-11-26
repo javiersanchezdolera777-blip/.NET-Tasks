@@ -1,0 +1,13 @@
+# Ignorar carpetas de compilación
+**/bin/
+**/obj/
+
+# Ignorar configuraciones de IDE
+.idea/
+*.user
+*.suo
+
+# Ignorar bases de datos locales y logs
+*.db
+*.sqlite
+*.log
